@@ -1,0 +1,17 @@
+# Exclude from shinyapps.io deployment
+renv/library
+renv/staging
+renv/python
+.Rproj.user
+rsconnect
+docs/
+screenshots
+*.Rproj
+00_setup*.R
+data_preparation.R
+.git
+.gitignore
+README.md
+_initial_setup/
+screenshots/
+
